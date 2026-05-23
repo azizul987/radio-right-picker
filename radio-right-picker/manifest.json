@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Radio Right Picker",
+  "version": "1.0",
+  "description": "Memilih radio button paling kanan untuk setiap pertanyaan.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Radio Right Picker"
+  }
+}
